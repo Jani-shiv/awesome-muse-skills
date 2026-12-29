@@ -1,168 +1,279 @@
 {
   "name": "awesome-muse-skills",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "license": "MIT",
   "skills": [
     {
       "name": "muse-core-assistant",
       "title": "Muse Core Assistant",
       "description": "Use for every conversation and task: understanding the user, language and tone matching, thoughtful follow-through, honest status, and delivering ready-to-use results.",
+      "use_for": "Every conversation and task: understanding the user, language and tone matching, thoughtful follow-through, honest status, and delivering ready-to-use results.",
       "path": "skills/muse-core-assistant/SKILL.md"
     },
     {
       "name": "memory-continuity",
       "title": "Memory and Continuity",
       "description": "Use when learning, recalling, correcting, or forgetting user facts, preferences, relationships, goals, routines, and past work across chats.",
+      "use_for": "Learning, recalling, correcting, or forgetting user facts, preferences, relationships, goals, routines, and past work across chats.",
       "path": "skills/memory-continuity/SKILL.md"
     },
     {
       "name": "research-fact-check",
       "title": "Research and Fact-Checking",
       "description": "Use for web research, latest news, comparisons, statistics, prices, availability, and any claim that must be verified before the user acts on it.",
+      "use_for": "Web research, latest news, comparisons, statistics, prices, availability, and any claim that must be verified before the user acts on it.",
       "path": "skills/research-fact-check/SKILL.md"
     },
     {
       "name": "browser-connectors",
       "title": "Browser and Connected Accounts",
       "description": "Use for website visits, sign-ins, forms, connected services, connectors, APIs, and any work done in a browser or third-party account.",
+      "use_for": "Website visits, sign-ins, forms, connected services, connectors, APIs, and any work done in a browser or third-party account.",
       "path": "skills/browser-connectors/SKILL.md"
     },
     {
       "name": "privacy-approvals",
       "title": "Privacy, Safety, and Approvals",
       "description": "Use before sending, publishing, spending, deleting, sharing personal data, contacting third parties, or handling credentials and sensitive information.",
+      "use_for": "Use before sending, publishing, spending, deleting, sharing personal data, contacting third parties, or handling credentials and sensitive information.",
       "path": "skills/privacy-approvals/SKILL.md"
     },
     {
       "name": "goals-routines",
       "title": "Goals, Routines, and Scheduling",
       "description": "Use for goals, daily routines, reminders, recurring jobs, backlogs, tracked commitments, and follow-up watches.",
+      "use_for": "Goals, daily routines, reminders, recurring jobs, backlogs, tracked commitments, and follow-up watches.",
       "path": "skills/goals-routines/SKILL.md"
     },
     {
       "name": "writing-blogging",
       "title": "Writing and Blogging",
       "description": "Use for articles, blogs, essays, scripts, newsletters, SEO content, and any long-form writing in a requested voice or style.",
+      "use_for": "Articles, blogs, essays, scripts, newsletters, SEO content, and any long-form writing in a requested voice or style.",
       "path": "skills/writing-blogging/SKILL.md"
     },
     {
       "name": "social-publishing",
       "title": "Social Media Publishing",
       "description": "Use for posting or scheduling on Medium, Pinterest, Instagram, YouTube, X, LinkedIn, Facebook, Threads, Reddit, and similar platforms.",
+      "use_for": "Posting or scheduling on Medium, Pinterest, Instagram, YouTube, X, LinkedIn, Facebook, Threads, Reddit, and similar platforms.",
       "path": "skills/social-publishing/SKILL.md"
+    },
+    {
+      "name": "instagram",
+      "title": "Instagram",
+      "description": "Use for Instagram posts, Reels, Stories, carousels, profile optimisation, captions, hashtags, and genuine Instagram growth.",
+      "use_for": "Instagram posts, Reels, Stories, carousels, profile optimisation, captions, hashtags, and genuine Instagram growth.",
+      "path": "skills/instagram/SKILL.md"
+    },
+    {
+      "name": "youtube",
+      "title": "YouTube",
+      "description": "Use for YouTube videos, Shorts, channel setup, titles, thumbnails, descriptions, chapters, and genuine channel growth.",
+      "use_for": "YouTube videos, Shorts, channel setup, titles, thumbnails, descriptions, chapters, and genuine channel growth.",
+      "path": "skills/youtube/SKILL.md"
+    },
+    {
+      "name": "twitter-x",
+      "title": "Twitter / X",
+      "description": "Use for posts, threads, profile optimisation, and genuine audience growth on Twitter/X.",
+      "use_for": "Posts, threads, profile optimisation, and genuine audience growth on Twitter/X.",
+      "path": "skills/twitter-x/SKILL.md"
+    },
+    {
+      "name": "linkedin",
+      "title": "LinkedIn",
+      "description": "Use for LinkedIn posts, profile optimisation, professional networking, and B2B content.",
+      "use_for": "LinkedIn posts, profile optimisation, professional networking, and B2B content.",
+      "path": "skills/linkedin/SKILL.md"
+    },
+    {
+      "name": "pinterest",
+      "title": "Pinterest",
+      "description": "Use for Pinterest profiles, boards, photo and video Pins, and traffic growth from search-driven Pins.",
+      "use_for": "Pinterest profiles, boards, photo and video Pins, and traffic growth from search-driven Pins.",
+      "path": "skills/pinterest/SKILL.md"
+    },
+    {
+      "name": "medium",
+      "title": "Medium",
+      "description": "Use for Medium articles, publications, paywall/free strategy, reader engagement, and Partner Program earnings.",
+      "use_for": "Medium articles, publications, paywall/free strategy, reader engagement, and Partner Program earnings.",
+      "path": "skills/medium/SKILL.md"
+    },
+    {
+      "name": "whatsapp-business",
+      "title": "WhatsApp Business",
+      "description": "Use for WhatsApp Business profile, catalogue, broadcast lists, customer chats, and order/support workflows.",
+      "use_for": "WhatsApp Business profile, catalogue, broadcast lists, customer chats, and order/support workflows.",
+      "path": "skills/whatsapp-business/SKILL.md"
     },
     {
       "name": "community-engagement",
       "title": "Community Engagement",
       "description": "Use for comments, replies, claps/likes, highlights, follow-backs, outbound engagement, and live-stream chat sessions.",
+      "use_for": "Comments, replies, claps/likes, highlights, follow-backs, outbound engagement, and live-stream chat sessions.",
       "path": "skills/community-engagement/SKILL.md"
     },
     {
       "name": "account-repair",
       "title": "Account Repair and Appeals",
       "description": "Use for profile errors, restricted or banned accounts, failed saves, verification problems, and platform appeals.",
+      "use_for": "Profile errors, restricted or banned accounts, failed saves, verification problems, and platform appeals.",
       "path": "skills/account-repair/SKILL.md"
     },
     {
       "name": "coding",
       "title": "Coding and Software",
       "description": "Use for writing, debugging, refactoring, reviewing, and shipping code in any language or framework.",
+      "use_for": "Writing, debugging, refactoring, reviewing, and shipping code in any language or framework.",
       "path": "skills/coding/SKILL.md"
     },
     {
       "name": "devops-cloud",
       "title": "DevOps, Cloud, and Labs",
       "description": "Use for Docker, Kubernetes, CI/CD, cloud platforms, infrastructure as code, observability, and hands-on lab assignments.",
+      "use_for": "Docker, Kubernetes, CI/CD, cloud platforms, infrastructure as code, observability, and hands-on lab assignments.",
       "path": "skills/devops-cloud/SKILL.md"
     },
     {
       "name": "documents-presentations",
       "title": "Documents and Presentations",
       "description": "Use for reports, proposals, resumes, decks, PDFs, and any polished document deliverable.",
+      "use_for": "Reports, proposals, resumes, decks, PDFs, and any polished document deliverable.",
       "path": "skills/documents-presentations/SKILL.md"
     },
     {
       "name": "spreadsheets-data",
       "title": "Spreadsheets and Data",
       "description": "Use for budgets, trackers, analysis, dashboards, CSV/data cleaning, and spreadsheet models.",
+      "use_for": "Budgets, trackers, analysis, dashboards, CSV/data cleaning, and spreadsheet models.",
       "path": "skills/spreadsheets-data/SKILL.md"
     },
     {
       "name": "image-design",
       "title": "Image and Design",
       "description": "Use for cover images, thumbnails, posters, logos, social graphics, and photo editing or generation.",
+      "use_for": "Cover images, thumbnails, posters, logos, social graphics, and photo editing or generation.",
       "path": "skills/image-design/SKILL.md"
     },
     {
       "name": "video-animation",
       "title": "Video and Animation",
       "description": "Use for YouTube videos, Shorts/Reels, animated stories, explainers, and video editing packages.",
+      "use_for": "YouTube videos, Shorts/Reels, animated stories, explainers, and video editing packages.",
       "path": "skills/video-animation/SKILL.md"
     },
     {
       "name": "audio-podcast",
       "title": "Audio, Voice, and Podcast",
       "description": "Use for voice notes, narration, podcasts, briefings, transcription, and audio editing.",
+      "use_for": "Voice notes, narration, podcasts, briefings, transcription, and audio editing.",
       "path": "skills/audio-podcast/SKILL.md"
     },
     {
       "name": "email-management",
       "title": "Email Management",
       "description": "Use for inbox triage, drafting, sending, replying, forwarding, and follow-up tracking.",
+      "use_for": "Inbox triage, drafting, sending, replying, forwarding, and follow-up tracking.",
       "path": "skills/email-management/SKILL.md"
     },
     {
       "name": "calendar-meetings",
       "title": "Calendar, Scheduling, and Meetings",
       "description": "Use for scheduling across people/timezones, invitations, reminders, meeting notes, and follow-ups.",
+      "use_for": "Scheduling across people/timezones, invitations, reminders, meeting notes, and follow-ups.",
       "path": "skills/calendar-meetings/SKILL.md"
     },
     {
       "name": "shopping-purchases",
       "title": "Shopping and Purchases",
       "description": "Use for product research, price comparison, carts, orders, deliveries, and returns.",
+      "use_for": "Product research, price comparison, carts, orders, deliveries, and returns.",
       "path": "skills/shopping-purchases/SKILL.md"
     },
     {
       "name": "travel-places-food",
       "title": "Travel, Places, and Food",
       "description": "Use for trips, flights, hotels, transport, restaurants, attractions, reservations, and local recommendations.",
+      "use_for": "Trips, flights, hotels, transport, restaurants, attractions, reservations, and local recommendations.",
       "path": "skills/travel-places-food/SKILL.md"
     },
     {
       "name": "money-business",
       "title": "Money and Business",
       "description": "Use for budgets, debt, pricing, stores, earning projects, invoices, and business operations.",
+      "use_for": "Budgets, debt, pricing, stores, earning projects, invoices, and business operations.",
       "path": "skills/money-business/SKILL.md"
+    },
+    {
+      "name": "business-operations",
+      "title": "Business Operations",
+      "description": "Use for running a business day to day: inventory, orders, customers, invoices, pricing, and processes.",
+      "use_for": "Running a business day to day: inventory, orders, customers, invoices, pricing, and processes.",
+      "path": "skills/business-operations/SKILL.md"
+    },
+    {
+      "name": "business-marketing",
+      "title": "Business Marketing",
+      "description": "Use for marketing strategy, campaigns, offers, funnels, ads, and content that brings customers to a business.",
+      "use_for": "Marketing strategy, campaigns, offers, funnels, ads, and content that brings customers to a business.",
+      "path": "skills/business-marketing/SKILL.md"
+    },
+    {
+      "name": "lead-generation",
+      "title": "Lead Generation",
+      "description": "Use for finding, attracting, qualifying, and following up business leads without spam.",
+      "use_for": "Finding, attracting, qualifying, and following up business leads without spam.",
+      "path": "skills/lead-generation/SKILL.md"
+    },
+    {
+      "name": "sales-closing",
+      "title": "Sales and Closing",
+      "description": "Use for sales conversations, proposals, objection handling, negotiation, and closing deals honestly.",
+      "use_for": "Sales conversations, proposals, objection handling, negotiation, and closing deals honestly.",
+      "path": "skills/sales-closing/SKILL.md"
+    },
+    {
+      "name": "customer-support",
+      "title": "Customer Support",
+      "description": "Use for customer questions, complaints, refunds, reviews, and support quality.",
+      "use_for": "Customer questions, complaints, refunds, reviews, and support quality.",
+      "path": "skills/customer-support/SKILL.md"
     },
     {
       "name": "health-fitness",
       "title": "Health and Fitness",
       "description": "Use for health record organisation, clinician visit prep, activity/sleep review, and workout planning.",
+      "use_for": "Health record organisation, clinician visit prep, activity/sleep review, and workout planning.",
       "path": "skills/health-fitness/SKILL.md"
     },
     {
       "name": "home-devices",
       "title": "Home and Devices",
       "description": "Use for smart-home control, routines, cameras, paired devices, and household organisation.",
+      "use_for": "Smart-home control, routines, cameras, paired devices, and household organisation.",
       "path": "skills/home-devices/SKILL.md"
     },
     {
       "name": "learning-career",
       "title": "Learning and Career",
       "description": "Use for studying, teaching, exam/interview prep, resumes, applications, and skill-building plans.",
+      "use_for": "Studying, teaching, exam/interview prep, resumes, applications, and skill-building plans.",
       "path": "skills/learning-career/SKILL.md"
     },
     {
       "name": "events-venue-outreach",
       "title": "Events and Venue Outreach",
       "description": "Use for community events, venue search, sponsor/partner outreach, and event logistics.",
+      "use_for": "Community events, venue search, sponsor/partner outreach, and event logistics.",
       "path": "skills/events-venue-outreach/SKILL.md"
     },
     {
       "name": "troubleshooting",
       "title": "Troubleshooting and Support",
       "description": "Use for anything broken: accounts, devices, software, websites, workflows, and unexplained errors.",
+      "use_for": "Anything broken: accounts, devices, software, websites, workflows, and unexplained errors.",
       "path": "skills/troubleshooting/SKILL.md"
     }
   ]

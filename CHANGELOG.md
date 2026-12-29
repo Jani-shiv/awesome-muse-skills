@@ -3,6 +3,15 @@
 All notable changes to Awesome Muse Skills are documented here.
 Versions follow the skill files' `version` field.
 
+## 1.1.0 — 2026-12-29
+
+- 12 new specific skills: Instagram, YouTube, Twitter/X, LinkedIn,
+  Pinterest, Medium, WhatsApp Business, Business Operations, Business
+  Marketing, Lead Generation, Sales and Closing, and Customer Support.
+  The library now has 39 skills.
+- README library table now describes what every skill is used for.
+- Repository social preview image added.
+
 ## 1.0.0 — 2026-12-29
 
 First public release.
