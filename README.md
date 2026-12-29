@@ -1,6 +1,6 @@
 # Awesome Muse Skills
 
-![Awesome Muse Skills](assets/social-preview.png)
+![Awesome Muse Skills](assets/banner.png)
 
 [![Licence: MIT](https://img.shields.io/badge/Licence-MIT-green.svg)](LICENSE)
 [![Skills](https://img.shields.io/badge/Skills-39-blue.svg)](skills/)
