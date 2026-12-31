@@ -107,7 +107,6 @@ what that skill is used for — install the ones your work needs.
 | [`learning-career`](skills/learning-career/SKILL.md) | **Learning and Career** — Studying, teaching, exam/interview prep, resumes, applications, and skill-building plans. |
 | [`events-venue-outreach`](skills/events-venue-outreach/SKILL.md) | **Events and Venue Outreach** — Community events, venue search, sponsor/partner outreach, and event logistics. |
 | [`troubleshooting`](skills/troubleshooting/SKILL.md) | **Troubleshooting and Support** — Anything broken: accounts, devices, software, websites, workflows, and unexplained errors. |
-
 | [`seo`](skills/seo/SKILL.md) | **SEO** — Search engine optimisation: keyword research, on-page and technical SEO, content briefs, internal linking, and ranking audits without black-hat tactics. |
 | [`paid-ads`](skills/paid-ads/SKILL.md) | **Paid Ads** — Paid advertising on Google, Meta, and similar platforms: campaign structure, ad copy, budgets, targeting, and performance review with spend approval. |
 | [`prompt-engineering`](skills/prompt-engineering/SKILL.md) | **Prompt Engineering** — Writing, testing, and improving prompts and system instructions for AI agents: structure, examples, constraints, and evaluation. |
