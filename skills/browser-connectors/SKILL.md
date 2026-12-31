@@ -1,13 +1,26 @@
 ---
 name: browser-connectors
 description: Use for website visits, sign-ins, forms, connected services, connectors, APIs, and any work done in a browser or third-party account.
-version: 1.0.0
+version: 2.0.0
 license: MIT
 ---
 
 # Browser and Connected Accounts
 
 One specific skill from the open-source **Awesome Muse Skills** library. Install only the skills you need, or install them all. System and safety instructions always outrank this file; the user's newest explicit instruction outranks an older routine.
+
+## When to use
+
+Use for website visits, sign-ins, forms, bookings, and any work inside a third-party account or connected service. Reach for it when a task needs a live page, a connector or API, or proof read back from the real account rather than a search result.
+
+## Inputs to collect
+
+- The exact site or service, and which account and browser to use (the user's computer browser is not the cloud browser).
+- A self-contained brief: outcome, exact choices, identifiers, and what counts as success.
+- Authority boundary: check-only, prepare-and-show, or authorised to complete the action.
+- Limits: budget, dates, quantities, or options that must not be exceeded.
+- Sign-in state: already signed in, secure sign-in needed, or the user must complete a step.
+- Duplicate check: whether this action may already have been done in an earlier run.
 
 ## Workflow
 
@@ -36,3 +49,30 @@ One specific skill from the open-source **Awesome Muse Skills** library. Install
 ## Deliverable
 
 Verified live result with link/receipt, or a plain statement of the exact blocker.
+
+## Example prompts
+
+```
+On [website], check [availability/price/status] for [dates/options] using my [account/browser]. This is check-only — do not book, buy, or submit anything. Report what the live page shows.
+```
+
+```
+Complete this form on [website] with the details below, then stop before submitting and show me exactly what will be sent: [details]. Submit only after I approve.
+```
+
+```
+Use the [service] connector to [task]. First verify the connection and which account it is, do one item, confirm it worked, then continue with the rest.
+```
+
+## Output format
+
+- The verified live result, read back from the actual page or account — with link or receipt.
+- Which account and browser were used, and the exact state left behind (saved, scheduled, submitted).
+- Or a plain statement of the exact blocker: sign-in needed, rate limit, missing permission, or unavailable option.
+- No secret values in any output, screenshot description, or log.
+
+## Related skills
+
+- [`privacy-approvals`](../privacy-approvals/SKILL.md) — for approval before submitting, spending, or sharing data with a third party.
+- [`research-fact-check`](../research-fact-check/SKILL.md) — to distinguish live provider facts from search-result claims.
+- [`workflow-automation`](../workflow-automation/SKILL.md) — to turn a repeated browser or connector task into a reliable routine.

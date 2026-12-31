@@ -1,9 +1,9 @@
 # Awesome Muse Skills
 
-![Awesome Muse Skills](assets/banner.png)
+![Awesome Muse Skills](assets/banner-v2.png)
 
 [![Licence: MIT](https://img.shields.io/badge/Licence-MIT-green.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/Skills-39-blue.svg)](skills/)
+[![Skills](https://img.shields.io/badge/Skills-44-blue.svg)](skills/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 **The open-source skill library for Muse — one specific `SKILL.md` file
@@ -12,6 +12,12 @@ per working area.**
 Not one giant file. Every area gets its own focused `SKILL.md`, so you
 install exactly what you need: one skill, a few, or the whole library.
 Together they cover almost every working area of a personal AI agent.
+
+**Version 2.0.0 — detailed edition.** Every skill now includes when to
+use it, the inputs to collect first, a step-by-step workflow, a quality
+gate, pitfalls, example prompts, the output format, and related skills,
+plus a companion [prompts library](prompts/README.md) with five
+copy-paste prompts per skill.
 
 ## Install
 
@@ -24,7 +30,7 @@ Start with [`muse-core-assistant`](skills/muse-core-assistant/SKILL.md) and
 [`memory-continuity`](skills/memory-continuity/SKILL.md), then add the areas
 you actually use.
 
-## The library (39 skills)
+## The library (44 skills)
 
 Every skill below is one specific file. The description says exactly
 what that skill is used for — install the ones your work needs.
@@ -71,7 +77,34 @@ what that skill is used for — install the ones your work needs.
 | [`events-venue-outreach`](skills/events-venue-outreach/SKILL.md) | **Events and Venue Outreach** — Community events, venue search, sponsor/partner outreach, and event logistics. |
 | [`troubleshooting`](skills/troubleshooting/SKILL.md) | **Troubleshooting and Support** — Anything broken: accounts, devices, software, websites, workflows, and unexplained errors. |
 
+| [`seo`](skills/seo/SKILL.md) | **SEO** — Search engine optimisation: keyword research, on-page and technical SEO, content briefs, internal linking, and ranking audits without black-hat tactics. |
+| [`paid-ads`](skills/paid-ads/SKILL.md) | **Paid Ads** — Paid advertising on Google, Meta, and similar platforms: campaign structure, ad copy, budgets, targeting, and performance review with spend approval. |
+| [`prompt-engineering`](skills/prompt-engineering/SKILL.md) | **Prompt Engineering** — Writing, testing, and improving prompts and system instructions for AI agents: structure, examples, constraints, and evaluation. |
+| [`workflow-automation`](skills/workflow-automation/SKILL.md) | **Workflow Automation** — Automating repetitive work: triggers, integrations, scheduled jobs, webhooks, and safe human-in-the-loop automation design. |
+| [`public-speaking`](skills/public-speaking/SKILL.md) | **Public Speaking** — Talks, presentations, pitches, and stage confidence: structure, slides support, rehearsal, Q&A preparation, and delivery coaching. |
+
 Machine-readable index: [`catalog.json`](catalog.json).
+
+## Prompts library
+
+Every skill has a companion prompt file in [`prompts/`](prompts/README.md):
+five copy-paste prompts per skill, grouped by goal (start, improve, fix,
+grow, review), with `[placeholders]` you fill in. That is 220 ready-to-use
+prompts across the library — see the
+[prompts library index](prompts/README.md) to browse them by skill.
+
+## Watch the tour
+
+A 55-second video tour of the library, with voiceover:
+[`assets/demo.mp4`](assets/demo.mp4) — also embedded on the website below.
+
+[![Watch the Awesome Muse Skills tour](assets/demo-thumbnail.png)](assets/demo.mp4)
+
+## Website
+
+Browse, search, and filter all 44 skills — and copy a ready-to-use prompt
+for any of them — on the project website:
+**https://jani-shiv.github.io/awesome-muse-skills/**
 
 ## Honest note
 

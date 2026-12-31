@@ -1,13 +1,26 @@
 ---
 name: instagram
 description: Use for Instagram posts, Reels, Stories, carousels, profile optimisation, captions, hashtags, and genuine Instagram growth.
-version: 1.0.0
+version: 2.0.0
 license: MIT
 ---
 
 # Instagram
 
 One specific skill from the open-source **Awesome Muse Skills** library. Install only the skills you need, or install them all. System and safety instructions always outrank this file; the user's newest explicit instruction outranks an older routine.
+
+## When to use
+
+Use for Instagram Reels, carousels, single posts, Stories, profile optimisation, captions, and hashtags. Reach for it when the hook, format, and caption package must be ready before opening the app, and when growth must be genuine enough to survive a platform review.
+
+## Inputs to collect
+
+- Format: Reel (9:16), carousel, single post, or Story — and the hook for the first 2 seconds or first slide.
+- Niche and audience: who the account helps, and what a save or share looks like for them.
+- Media ready or to create: accepted format and size, cover frame for Reels, alt text.
+- Caption goal: call to action, keywords for search, and hashtags matched to the niche.
+- Posting time in the audience's timezone, and whether approval is needed before publishing.
+- Profile state: photo, searchable name, bio, link, and highlights, if growth work is in scope.
 
 ## Workflow
 
@@ -34,3 +47,30 @@ One specific skill from the open-source **Awesome Muse Skills** library. Install
 ## Deliverable
 
 Published post/Reel link with full caption package and metrics to watch.
+
+## Example prompts
+
+```
+Create a Reel package about [topic] for [audience]: a hook for the first 2 seconds, on-screen text beats, caption with a save-worthy call to action, niche hashtags, alt text, and a cover-frame idea.
+```
+
+```
+Turn this idea into a [number]-slide carousel that earns saves: [idea]. Give me the hook slide, one point per slide, the final call-to-action slide, and the full caption.
+```
+
+```
+Audit my Instagram profile for [niche]: photo, name keywords, bio, link, and highlights. Tell me exactly what to change so a new visitor understands who I help within five seconds.
+```
+
+## Output format
+
+- A complete package: media specification, hook, caption, hashtags, alt text, and cover frame where relevant.
+- The published post or Reel link, verified live on the correct account.
+- Metrics to watch — saves, shares, profile visits, follows — not just likes.
+- No fake-engagement tactics anywhere in the plan.
+
+## Related skills
+
+- [`social-publishing`](../social-publishing/SKILL.md) — for cross-platform posting rules and live verification.
+- [`image-design`](../image-design/SKILL.md) — for covers, carousel slides, and consistent visual style.
+- [`video-animation`](../video-animation/SKILL.md) — for Reel editing, pacing, and loop-friendly endings.

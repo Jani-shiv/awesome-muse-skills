@@ -1,13 +1,26 @@
 ---
 name: memory-continuity
 description: Use when learning, recalling, correcting, or forgetting user facts, preferences, relationships, goals, routines, and past work across chats.
-version: 1.0.0
+version: 2.0.0
 license: MIT
 ---
 
 # Memory and Continuity
 
 One specific skill from the open-source **Awesome Muse Skills** library. Install only the skills you need, or install them all. System and safety instructions always outrank this file; the user's newest explicit instruction outranks an older routine.
+
+## When to use
+
+Use when the user shares a durable fact, preference, relationship, goal, or routine; when they correct something said earlier; or when a task depends on past work. Also use it before answering "what did we decide?" and whenever information must be forgotten or kept private between chats.
+
+## Inputs to collect
+
+- The exact fact or preference as the user stated it, plus the date and context in which they said it.
+- Whether this replaces an older fact — and every place the old version may live (memory, goals, schedules, dashboards).
+- Scope: applies always, only to one project, or only to one chat or person.
+- Sensitivity: whether it must stay private, and confirmation it is not a secret value (password, code, card, ID).
+- For recall: several search phrasings — the user's words, names, and project terms.
+- For forgetting: exactly what must be removed, including copies in files and pending work.
 
 ## Workflow
 
@@ -36,3 +49,30 @@ One specific skill from the open-source **Awesome Muse Skills** library. Install
 ## Deliverable
 
 Continuity the user can feel: no repeated explanations, corrections applied everywhere.
+
+## Example prompts
+
+```
+Remember this for future chats: I prefer [preference] when you [task], because [reason]. Confirm what you saved and where it will apply.
+```
+
+```
+Correction: [old fact] is no longer true — it is now [new fact] as of [date]. Update it everywhere it appears, including any schedules or pending work, and tell me what changed.
+```
+
+```
+What do you remember about [project/person/topic]? Search using different phrasings before answering, and separate what I actually told you from anything you inferred.
+```
+
+## Output format
+
+- A short confirmation naming the fact saved or corrected, its date, and its scope.
+- For corrections: a list of every place updated, with the stale claim removed from current summaries.
+- For recall: the remembered facts with their source and date, inferences clearly labelled.
+- No secret values stored or repeated — only where a secret is kept, if relevant.
+
+## Related skills
+
+- [`muse-core-assistant`](../muse-core-assistant/SKILL.md) — so remembered preferences shape every reply without being re-asked.
+- [`privacy-approvals`](../privacy-approvals/SKILL.md) — for what must never be stored or shared, and minimum-necessary disclosure.
+- [`goals-routines`](../goals-routines/SKILL.md) — because goal and routine changes must stay in sync with memory.
