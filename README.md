@@ -1,6 +1,6 @@
 # Awesome Muse Skills
 
-![Awesome Muse Skills — one specific SKILL.md per working area](assets/banner-v2.png)
+![Awesome Muse Skills — one specific SKILL.md per working area](assets/banner-v3.png)
 
 ![Skills](https://img.shields.io/badge/skills-44-111111?style=flat-square)
 ![Prompts](https://img.shields.io/badge/prompts-220-b91c1c?style=flat-square)
@@ -26,10 +26,10 @@ prompts, the output format, and related skills. Beside the library sits a
 220 in total — and a [website](https://jani-shiv.github.io/awesome-muse-skills/)
 where you can search every skill and copy a prompt in seconds.
 
-A 55-second video tour of the library, with voiceover:
-[`assets/demo.mp4`](assets/demo.mp4) — also embedded on the website below.
+A 52-second newspaper-edition video tour of the library, with voiceover:
+[`assets/demo-v3.mp4`](assets/demo-v3.mp4) — also embedded on the website below.
 
-[![Watch the Awesome Muse Skills tour](assets/demo-thumbnail.png)](assets/demo.mp4)
+[![Watch the Awesome Muse Skills tour](assets/demo-thumbnail-v3.png)](assets/demo-v3.mp4)
 
 ---
 
@@ -40,7 +40,7 @@ A 55-second video tour of the library, with voiceover:
 | [`skills/`](skills/) | 44 detailed skills, one specific `SKILL.md` per working area — workflow, quality gate, pitfalls, example prompts, output format |
 | [`prompts/`](prompts/README.md) | 220 copy-paste prompts, five per skill, grouped by goal: start, improve, fix, grow, review |
 | [Website](https://jani-shiv.github.io/awesome-muse-skills/) | Search and filter all 44 skills, copy a ready-to-use prompt, watch the tour |
-| [`assets/demo.mp4`](assets/demo.mp4) | 55-second video tour of the library, with voiceover |
+| [`assets/demo-v3.mp4`](assets/demo-v3.mp4) | 55-second video tour of the library, with voiceover |
 | [`catalog.json`](catalog.json) | Machine-readable index of every skill and its prompts file |
 | [`templates/skill-template/`](templates/skill-template/SKILL.md) | The official template for writing a new skill |
 | [Discussions](https://github.com/Jani-shiv/awesome-muse-skills/discussions) | Ask questions, request a working area, share how you use a skill |
