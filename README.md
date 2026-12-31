@@ -1,25 +1,53 @@
 # Awesome Muse Skills
 
-![Awesome Muse Skills](assets/banner-v2.png)
+![Awesome Muse Skills — one specific SKILL.md per working area](assets/banner-v2.png)
 
-[![Licence: MIT](https://img.shields.io/badge/Licence-MIT-green.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/Skills-44-blue.svg)](skills/)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+![Skills](https://img.shields.io/badge/skills-44-111111?style=flat-square)
+![Prompts](https://img.shields.io/badge/prompts-220-b91c1c?style=flat-square)
+![Licence](https://img.shields.io/badge/licence-MIT-b91c1c?style=flat-square)
+![Template](https://img.shields.io/badge/template-ready-111111?style=flat-square)
+![Platform](https://img.shields.io/badge/for-Muse%20agents-111111?style=flat-square)
 
-**The open-source skill library for Muse — one specific `SKILL.md` file
-per working area.**
+---
 
-Not one giant file. Every area gets its own focused `SKILL.md`, so you
-install exactly what you need: one skill, a few, or the whole library.
-Together they cover almost every working area of a personal AI agent.
+## 🗞️ Front Page
 
-**Version 2.0.0 — detailed edition.** Every skill now includes when to
-use it, the inputs to collect first, a step-by-step workflow, a quality
-gate, pitfalls, example prompts, the output format, and related skills,
-plus a companion [prompts library](prompts/README.md) with five
-copy-paste prompts per skill.
+> **"What should my Muse be good at today?"** — One giant instruction
+> file tries to do everything and masters nothing. This library takes the
+> opposite bet: **44 specific `SKILL.md` files, one per working area** —
+> Instagram is its own skill, sales is its own skill, DevOps is its own
+> skill. Install one, a few, or all 44.
 
-## Install
+**Version 2.0.0 — the detailed edition.** Every skill now reads like a
+proper field guide: when to use it, the inputs to collect first, a
+step-by-step workflow, a quality gate, the pitfalls, three example
+prompts, the output format, and related skills. Beside the library sits a
+[prompts library](prompts/README.md) — five copy-paste prompts per skill,
+220 in total — and a [website](https://jani-shiv.github.io/awesome-muse-skills/)
+where you can search every skill and copy a prompt in seconds.
+
+A 55-second video tour of the library, with voiceover:
+[`assets/demo.mp4`](assets/demo.mp4) — also embedded on the website below.
+
+[![Watch the Awesome Muse Skills tour](assets/demo-thumbnail.png)](assets/demo.mp4)
+
+---
+
+## 🧰 The Toolbox
+
+| Section | What it does |
+|---|---|
+| [`skills/`](skills/) | 44 detailed skills, one specific `SKILL.md` per working area — workflow, quality gate, pitfalls, example prompts, output format |
+| [`prompts/`](prompts/README.md) | 220 copy-paste prompts, five per skill, grouped by goal: start, improve, fix, grow, review |
+| [Website](https://jani-shiv.github.io/awesome-muse-skills/) | Search and filter all 44 skills, copy a ready-to-use prompt, watch the tour |
+| [`assets/demo.mp4`](assets/demo.mp4) | 55-second video tour of the library, with voiceover |
+| [`catalog.json`](catalog.json) | Machine-readable index of every skill and its prompts file |
+| [`templates/skill-template/`](templates/skill-template/SKILL.md) | The official template for writing a new skill |
+| [Discussions](https://github.com/Jani-shiv/awesome-muse-skills/discussions) | Ask questions, request a working area, share how you use a skill |
+
+---
+
+## 📦 Install
 
 1. Pick a skill folder from [`skills/`](skills/).
 2. Copy it into your Muse custom-skills directory, keeping the folder name:
@@ -28,9 +56,12 @@ copy-paste prompts per skill.
 
 Start with [`muse-core-assistant`](skills/muse-core-assistant/SKILL.md) and
 [`memory-continuity`](skills/memory-continuity/SKILL.md), then add the areas
-you actually use.
+you actually use. Or press **Use this template** and start from the whole
+library at once.
 
-## The library (44 skills)
+---
+
+## 🗂️ The Library (44 skills)
 
 Every skill below is one specific file. The description says exactly
 what that skill is used for — install the ones your work needs.
@@ -85,7 +116,9 @@ what that skill is used for — install the ones your work needs.
 
 Machine-readable index: [`catalog.json`](catalog.json).
 
-## Prompts library
+---
+
+## ✉️ The Prompts Column
 
 Every skill has a companion prompt file in [`prompts/`](prompts/README.md):
 five copy-paste prompts per skill, grouped by goal (start, improve, fix,
@@ -93,45 +126,62 @@ grow, review), with `[placeholders]` you fill in. That is 220 ready-to-use
 prompts across the library — see the
 [prompts library index](prompts/README.md) to browse them by skill.
 
-## Watch the tour
+---
 
-A 55-second video tour of the library, with voiceover:
-[`assets/demo.mp4`](assets/demo.mp4) — also embedded on the website below.
-
-[![Watch the Awesome Muse Skills tour](assets/demo-thumbnail.png)](assets/demo.mp4)
-
-## Website
+## 🌐 The Website Edition
 
 Browse, search, and filter all 44 skills — and copy a ready-to-use prompt
 for any of them — on the project website:
 **https://jani-shiv.github.io/awesome-muse-skills/**
 
-## Honest note
+---
+
+## ⚖️ The Honest Note
 
 These files improve *how* your agent works. They do not grant tools,
 accounts, permissions, or abilities your agent does not already have, and
 system/safety instructions always outrank them.
 
-## Create your own skill
+---
+
+## 🖋️ Write Your Own Column
 
 Start from the official template:
 [`templates/skill-template/SKILL.md`](templates/skill-template/SKILL.md).
 Copy it, rename the folder to your skill's name, and follow its structure:
 workflow, quality gate, pitfalls, deliverable.
 
-## Contribute
+---
+
+## 🛣️ Roadmap
+
+- 44 detailed skills, one specific file per working area
+- Prompts library — 220 copy-paste prompts
+- Website with skill search and copy-a-prompt
+- Demo video with voiceover
+- More working areas, requested in [Discussions](https://github.com/Jani-shiv/awesome-muse-skills/discussions)
+- Community-contributed skills, reviewed against the quality gate
+
+---
+
+## 🤝 Contributing
 
 Improve a skill or add a missing working area — one specific file per area,
 lean and actionable, no personal data. Please read
 [CONTRIBUTING.md](CONTRIBUTING.md) first; issue and pull request templates
 will guide the rest.
 
-## Community
+Community pages: [Code of Conduct](CODE_OF_CONDUCT.md) ·
+[Security Policy](SECURITY.md) · [Changelog](CHANGELOG.md)
 
-- [Code of Conduct](CODE_OF_CONDUCT.md) — how we work together
-- [Security Policy](SECURITY.md) — reporting unsafe guidance
-- [Changelog](CHANGELOG.md) — what changed in each release
+---
 
-## Licence
+## ⭐ Star History
 
-[MIT](LICENSE) — free for everyone to use, copy, modify, and share.
+[![Star History Chart](https://api.star-history.com/svg?repos=Jani-shiv/awesome-muse-skills&type=Date)](https://star-history.com/#Jani-shiv/awesome-muse-skills&Date)
+
+---
+
+*— 30 —*
+
+Built in public by [Shiv Jani](https://github.com/Jani-shiv) · MIT License
